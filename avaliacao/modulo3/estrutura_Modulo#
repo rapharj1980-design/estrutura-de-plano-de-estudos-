@@ -1,0 +1,14 @@
+### Módulo 3 --- Laços de repetição
+
+**Objetivo:** repetir instruções e controlar a execução de um laço.
+
+-   [ ] Aula 01 --- Entender a estrutura do `for`.
+-   [ ] Aula 02 --- Inicialização, condição e incremento.
+-   [ ] Aula 03 --- Acompanhar cada volta do laço, passo a passo.
+-   [ ] Aula 04 --- Contadores e acumuladores.
+-   [ ] Aula 05 --- Introdução ao `while`.
+-   [ ] Aula 06 --- Comparação entre `for` e `while`.
+-   [ ] Aula 07 --- Exercício prático: percorrer uma lista de peças.
+
+**Critério de conclusão:** escrever um laço, prever todas as repetições
+e explicar quando e por que ele termina.
